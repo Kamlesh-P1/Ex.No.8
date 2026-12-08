@@ -1,55 +1,144 @@
 ## Exp 8: Reproducing an Image Using Prompts for Image Generation
 
-# Date :
-# Reg. No. 
+**Date:** 08.12.2026
 
-## Aim:
-To demonstrate the ability of text-to-image generation tools to reproduce an existing image by crafting precise prompts. The goal is to identify key elements within the image and use these details to generate an image as close as possible to the original.
+**Name : KAMLESH P**
 
-## Procedure:
-1.	Analyze the Given Image:
-○	Examine the image carefully, noting key elements such as:
-■	Objects/Subjects (e.g., people, animals, objects)
-■	Colors (e.g., dominant hues, contrasts)
-■	Textures (e.g., smooth, rough, glossy)
-■	Lighting (e.g., bright, dim, shadows)
-■	Background (e.g., outdoor, indoor, simple, detailed)
-■	Composition (e.g., focal points, perspective)
-■	Style (e.g., realistic, artistic, cartoonish)
-2.	Create the Basic Prompt:
-○	Write an initial, simple description of the image. For example, if the image shows a landscape, the prompt could be "A serene landscape with mountains and a river."
-3.	Refine the Prompt with More Detail:
-○	Add specific details such as colors, mood, and time of day. For example: "A serene landscape during sunset with purple mountains, a calm river reflecting the colors of the sky, and a few trees along the shore."
-4.	Identify Style and Artistic Influences:
-○	If the image has a particular style (e.g., impressionist painting, realistic photography, minimalistic), include that in the prompt. For example: "A serene landscape in the style of a watercolor painting with soft, blended colors."
-5.	Adjust and Fine-tune:
-○	Refine the prompt further by adding specific instructions about elements like textures, weather conditions, or any other distinctive features in the image. For example: "A serene landscape during sunset with purple mountains, a calm river reflecting the colors of the sky, a few trees along the shore, and soft, pastel tones in the clouds."
-6.	Generate the Image:
-○	Use the crafted prompt to generate the image in a text-to-image model (e.g., DALL·E, Stable Diffusion, MidJourney).
-7.	Compare the Generated Image with the Original:
-○	Assess how closely the generated image matches the original in terms of colors, composition, subject, and style. Note the differences and refine the prompt if necessary.
-## Tools/LLMs for Image Generation:
-●	DALL·E (by OpenAI): A text-to-image generation tool capable of creating detailed images from textual prompts.
-○	Website: DALL·E
-●	Stable Diffusion: An open-source model for generating images from text prompts, known for its flexibility and customizable outputs.
-○	Website: Stable Diffusion
-●	MidJourney: A popular AI tool for generating visually striking and creative images based on text descriptions.
-○	Website: MidJourney
-## Instructions:
-1.	Examine the Given Image: Study the image to understand its key features—objects, colors, lighting, composition, and any stylistic choices.
-2.	Write the Basic Prompt: Start with a simple description of the primary elements in the image (e.g., "A sunset over a mountain range").
-3.	Refine and Add Details: Improve the prompt by incorporating specifics like colors, shapes, textures, and style (e.g., "A sunset over purple mountains, with a golden sky and a calm river flowing through the valley").
-4.	Use the Selected Tool: Choose an image generation model (e.g., DALL·E, Stable Diffusion, or MidJourney) and input the refined prompt.
-5.	Iterate and Adjust: If the initial result isn't quite right, adjust the prompt further based on the differences observed between the generated and original image.
-6.	Save and Document: Save the generated image and document your prompt alongside any observations on how the output compares to the original.
-## Deliverables:
-1.	The Original Image: Provided image for reference.
-2.	The Final Generated Image: The image created using your refined prompt.
-3.	Prompts Used: The text prompts created during the experiment.
-4.	Comparison Report: A report highlighting the differences and similarities between the original and generated images, along with any adjustments made to the prompt.
+**Reg. No.:** 212225240067
 
-## Conclusion:
-By using detailed and well-crafted prompts, text-to-image generation models can be effective in reproducing an image closely. The quality of the generated image depends on how accurately the prompt describes the image's key elements. The experiment demonstrates the importance of prompt refinement and iteration when working with AI tools to achieve desired outcomes. With practice, the model can generate images that closely match real-world visuals, which is useful for creative and practical applications.
+## AIM
+
+To reproduce two images using AI image generation tools by creating basic and refined prompts and comparing the generated images with the reference images.
+
+## AI TOOLS REQUIRED
+
+1. ChatGPT
+2. Gemini (Image Generation)
+
+## PROCEDURE
+
+1. Select two reference images.
+2. Analyse the objects, colours, lighting, background and composition.
+3. Create a basic prompt describing each image.
+4. Refine the prompts by adding visual details.
+5. Generate images using ChatGPT.
+6. Compare the generated images with the reference images.
+7. Record the similarities and differences.
+
+# IMAGE 1 – MOUNTAIN LANDSCAPE
+
+## Image Analysis
+
+- Objects: Snow-covered mountains, lake, trees and rocks.
+- Colours: Blue, green and white.
+- Lighting: Bright natural daylight.
+- Background: Mountain scenery.
+- Composition: Mountains reflected in a calm lake.
+- Style: Realistic photography.
+
+## Basic Prompt
+
+"A beautiful mountain landscape with a lake and snow-covered mountains."
+
+## Output 
+
+<img width="2720" height="1530" alt="Gemini_Generated_Image_tg3o63tg3o63tg3o" src="https://github.com/user-attachments/assets/206124c9-921f-4cfa-a12b-23a052190d06" />
 
 
-## IMAGES: (CHOOSE ANY TWO BELOW AND REPRODUCE)
+## Refined Prompt
+
+"A peaceful mountain landscape with snow-covered peaks, green pine trees, a clear blue sky, white clouds and a calm lake reflecting the mountains."
+
+## Output 
+
+<img width="2720" height="1530" alt="Gemini_Generated_Image_a1u4uqa1u4uqa1u4" src="https://github.com/user-attachments/assets/c13f3e6f-23a8-4c87-98ff-02e8e7a60dc7" />
+
+
+## Final Prompt
+
+"Generate a realistic high-resolution photograph of a beautiful mountain landscape featuring snow-covered mountain peaks, dense green pine trees, a crystal-clear lake reflecting the mountains and sky, natural daylight, bright blue sky with soft white clouds and rocks near the lakeshore. Maintain realistic colours, detailed textures and balanced composition."
+
+## Observation
+
+The generated image successfully represented the mountain scenery with realistic colours, snow-covered peaks, green trees and a reflective lake.
+
+# IMAGE 2 – SUNSET LAKE LANDSCAPE
+
+## Image Analysis
+
+- Objects: Lake, mountains, trees, rocks and flowers.
+- Colours: Orange, yellow, pink, blue and green.
+- Lighting: Golden sunset lighting.
+- Background: Forest and mountain landscape.
+- Composition: Sunset reflected on the lake.
+- Style: Realistic photography.
+
+## Basic Prompt
+
+"A beautiful sunset over a lake surrounded by mountains."
+
+## Output
+
+<img width="2720" height="1530" alt="Gemini_Generated_Image_nm7apnm7apnm7apn" src="https://github.com/user-attachments/assets/dafa86ae-6c8c-4e08-8402-2bf8aa1f7082" />
+
+
+## Refined Prompt
+
+"A peaceful sunset over a calm lake with orange and pink clouds, distant mountains, green trees and colourful reflections on the water."
+
+## Output
+
+<img width="2720" height="1530" alt="Gemini_Generated_Image_t1z3ebt1z3ebt1z3" src="https://github.com/user-attachments/assets/7b5e0b07-cac9-4df3-ba81-f71a6006c76d" />
+
+
+## Final Prompt
+
+"Generate a realistic high-quality photograph of a beautiful sunset over a calm mountain lake. Include a bright golden sun near the horizon, orange and pink clouds, distant blue-purple mountains, dense green forests, a large tree on the left side, rocks and colourful flowers in the foreground. The lake should reflect the golden sunlight and colourful sky. Use natural lighting, realistic textures and a wide-angle composition."
+
+## Observation
+
+The generated image reproduced the sunset atmosphere with golden reflections, colourful clouds, distant mountains and surrounding greenery.
+
+# COMPARISON REPORT
+
+| Feature | Image 1 | Image 2 |
+|---|---|---|
+| Main subject | Mountain landscape | Sunset lake |
+| Dominant colours | Blue and green | Orange and yellow |
+| Lighting | Daylight | Sunset |
+| Background | Snowy mountains | Forest and mountains |
+| Style | Realistic | Realistic |
+| Output quality | High | High |
+
+## SIMILARITIES
+
+1. Both generated images contain natural landscapes.
+2. Colours and lighting closely follow the prompts.
+3. The images contain realistic environmental details.
+4. The composition is visually appealing.
+
+## DIFFERENCES
+
+1. Minor differences in mountain shapes and tree arrangements.
+2. Some variations in water reflections.
+3. Slight differences in cloud patterns and lighting intensity.
+
+## OBSERVATIONS
+
+1. Basic prompts generated general images.
+2. Refined prompts produced more detailed results.
+3. Describing colours improved visual similarity.
+4. Lighting and background descriptions improved image quality.
+5. Detailed prompts helped generate realistic images.
+
+## CONCLUSION
+
+The experiment demonstrated how text-to-image generation tools can reproduce images using carefully designed prompts. Two different landscape images were selected and analysed based on their objects, colours, lighting, background and composition.
+
+Basic prompts were improved by adding specific visual details. The generated images closely represented the intended scenes. This experiment demonstrated that prompt refinement plays an important role in producing accurate and visually appealing AI-generated images.
+
+## RESULT
+
+Two landscape images were successfully generated using ChatGPT with refined prompts. The experiment demonstrated the effectiveness of prompt engineering in improving the quality and visual details of AI-generated images.
+
+
